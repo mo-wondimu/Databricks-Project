@@ -1,8 +1,0 @@
-MAGIC - Click the **Genie icon** in the right sidebar to open the chat panel.
-# MAGIC - Press **Cmd + I** (Mac) or **Ctrl + I** (Windows) inside any cell to invoke the in-cell Genie Code prompt.
-# MAGIC
-# MAGIC Use it to keep building beyond this course — describe what you want to do in plain language and let Genie Code help draft the code.
-# MAGIC
-# MAGIC </div>
-# MAGIC </div>
-
